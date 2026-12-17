@@ -14,15 +14,15 @@ Will also install eiskaltdcpp-daemon/gir1.2-gtk-4.0 if are not already installed
 \
 \
 On openSUSE, run the following as __root__:\
-For openSUSE Tumbleweed(x86_64/i586 aarch64)(313 314):
-```sh
-zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Tumbleweed/home:costin.repo
-```
 For openSUSE Leap(x86_64 aarch64)(313):
 ```sh
 zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Leap_16.1/home:costin.repo
 ```
 Replace *16.1* with *16.0* if needed.\
+For openSUSE Tumbleweed(x86_64/i586 aarch64)(313 314):
+```sh
+zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Tumbleweed/home:costin.repo
+```
 And(regarding the above-mentioned versions, replace *313* with *314* if needed):
 ```sh
 zypper refresh
